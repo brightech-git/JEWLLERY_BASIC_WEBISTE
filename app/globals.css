@@ -1,0 +1,173 @@
+@import "tailwindcss";
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+}
+
+@media (max-width: 768px) {
+  html {
+    font-size: 14.5px;
+  }
+}
+
+@media (max-width: 480px) {
+  html {
+    font-size: 13.5px;
+  }
+}
+
+
+/* ── Font role assignments ───────────────────────────────────────────────── */
+/*  Logo               → Cinzel                                              */
+/*  H1, H2             → Playfair Display                                    */
+/*  Product names      → Poppins SemiBold                                    */
+/*  Descriptions/body  → Poppins Regular                                     */
+/*  Buttons & prices   → Poppins Medium                                      */
+
+body {
+  font-family: var(--font-poppins), system-ui, sans-serif;
+  font-weight: 400;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+h1, h2 {
+  font-family: var(--font-lora), Georgia, serif;
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+}
+
+h3, h4, h5, h6 {
+  font-family: var(--font-poppins), system-ui, sans-serif;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  line-height: 1.2;
+}
+
+/* Brand mark / logo */
+.font-logo {
+  font-family: var(--font-cinzel), Georgia, serif;
+}
+
+/* Product names — Poppins SemiBold */
+.font-product-name {
+  font-family: var(--font-poppins), system-ui, sans-serif;
+  font-weight: 600;
+}
+
+/* Descriptions — Poppins Regular */
+.font-description {
+  font-family: var(--font-poppins), system-ui, sans-serif;
+  font-weight: 400;
+}
+
+/* Buttons & prices — Poppins Medium */
+button, .font-price,
+nav, label,
+.font-ui {
+  font-family: var(--font-poppins), system-ui, sans-serif;
+  font-weight: 500;
+}
+
+/* Display / accent — hero banners, pull-quotes, brand moments (same serif as headings) */
+.font-display {
+  font-family: var(--font-lora), Georgia, serif;
+}
+
+
+.responsive-p {
+  padding: 2.5rem;
+}
+
+.responsive-px {
+  padding-left: 2.5rem;
+  padding-right: 2.5rem;
+}
+
+.responsive-py {
+  padding-top: 2.5rem;
+  padding-bottom: 2.5rem;
+}
+
+.responsive-gap {
+  gap: 1.5rem;
+}
+
+@media (max-width: 768px) {
+  .responsive-p {
+    padding: 1.5rem;
+  }
+
+  .responsive-px {
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+  }
+
+  .responsive-py {
+    padding-top: 1.5rem;
+    padding-bottom: 1.5rem;
+  }
+
+  .responsive-gap {
+    gap: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .responsive-p {
+    padding: 1rem;
+  }
+
+  .responsive-px {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+
+  .responsive-py {
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+  }
+
+  .responsive-gap {
+    gap: 0.75rem;
+  }
+}
+
+.responsive-card {
+  width: 100%;
+  max-width: 440px;
+  margin-inline: auto;
+}
+
+.fluid-heading-lg {
+  font-family: var(--font-lora), Georgia, serif;
+  font-size: clamp(22px, 5.5vw, 30px);
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+}
+
+.fluid-heading-md {
+  font-family: var(--font-lora), Georgia, serif;
+  font-size: clamp(18px, 4.5vw, 24px);
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+}
+
+p,
+span,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  overflow-wrap: break-word;
+  word-break: break-word;
+}
